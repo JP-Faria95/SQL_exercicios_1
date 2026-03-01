@@ -12,6 +12,7 @@ A complexidade crescente permitiu que as resoluções saíssem do uso básico de
 
 Durante a resolução dos exercícios, foi possível trabalhar:
 -> Conversão de requisitos textuais em lógica de relacionamentos
+
 -> Construção de querys utilizando diferentes níveis de 'JOIN'
 -> Utilização das clausulas de agrupamento e busca, 'GROUP BY' e 'HAVING'
 -> Utilização das funções de agregação 'AVG()', 'COUNT()', 'MAX()', 'MIN()' e 'SUM()'
